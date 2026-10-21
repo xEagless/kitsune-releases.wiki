@@ -34,7 +34,7 @@ Under **Capture**:
 
 ## 5. Set the trigger
 
-**Trigger** decides when the capture starts. The default, **Edge** on CH0, rising, starts recording at the first rising edge on CH0. Pick **None** to start right away. There are also pulse-width and pattern triggers, covered on their own page.
+**Trigger** decides when the capture starts. The default, **Edge** on CH0, rising, starts recording at the first rising edge on CH0. Pick **None** to start right away. There are also pulse-width and pattern triggers: see [Triggers](Triggers).
 
 ## 6. Capture
 

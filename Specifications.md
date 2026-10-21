@@ -34,7 +34,7 @@ A capture is held in your PC's memory, up to the budget you choose: **256 MB**, 
 
 | | |
 |---|---|
-| Edge | rising, falling or either, on any digital channel |
+| Edge | rising, falling or either, on any channel's logic level; or on a voltage level, on a channel recording only its voltage |
 | Pulse width | positive or negative pulse: narrower than, wider than, in range, out of range, or a timeout (fires as soon as a line has been stuck longer than the time you set) |
 | Pattern | any combination of channels high, low or don't-care (up to 83.33 MS/s) |
 | Scope | edge on the voltage, at a level you set (or drag on screen), positive or negative; also pattern and pulse width; or free run |

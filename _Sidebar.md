@@ -6,6 +6,12 @@
 - [The Kitsune window](The-Kitsune-window)
 - [Your first capture](Your-first-capture)
 
+**Using Kitsune**
+- [The Analyzer](The-Analyzer)
+- [Channels and logic levels](Channels-and-logic-levels)
+- [Capture settings](Capture-settings)
+- [Triggers](Triggers)
+
 **Reference**
 - [Specifications](Specifications)
 

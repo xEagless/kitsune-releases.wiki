@@ -11,6 +11,13 @@ This wiki explains what each part of the Kitsune app does and how to get good re
 3. **[The Kitsune window](The-Kitsune-window)**: a tour of the screen.
 4. **[Your first capture](Your-first-capture)**: from plugging in to a decoded bus in a few minutes.
 
+## Using Kitsune
+
+- **[The Analyzer](The-Analyzer)**: moving around, measuring, cursors, markers, the decoded data and statistics.
+- **[Channels and logic levels](Channels-and-logic-levels)**: D and A, names, probes, logic levels, setups and Auto setup.
+- **[Capture settings](Capture-settings)**: Stream and Burst, sample rates, length, Repeat, pre-trigger, memory.
+- **[Triggers](Triggers)**: edge, voltage level, pulse width and pattern.
+
 ## At a glance
 
 | | |
