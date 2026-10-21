@@ -10,7 +10,11 @@ Set it in the **Trigger** section of the settings panel. **Type** is one of:
 
 Starts at a **rising**, **falling** or **either** edge on the **Channel** you choose. This is the default (CH0, rising).
 
-**On a channel with only A on**, an edge trigger becomes an **analog-level trigger**: it fires when that channel's voltage crosses its level, rising or falling. The level is that channel's **Logic level** value (see [Logic level](Channels-and-logic-levels#logic-level)), which can be anywhere in the analog range, negative too. To ignore noise, the signal must first be about a quarter of a volt on the other side of the level, and stay across it for two samples in a row.
+**On a channel with only A on**, an edge trigger becomes an **analog-level trigger**: it fires when that channel's voltage crosses a **Level**, rising or falling. The Level row appears under the channel when you pick one:
+
+![An analog-level trigger and its Level](images/triggers/trigger-level.png)
+
+The level can be anywhere in the analog range, negative too, and is shown in the channel's probe units (see [Probes](Channels-and-logic-levels#probes)). While waiting, the status pill shows it: *CH6, rising edge at 2.50 V*. To ignore noise, the signal must first be about a quarter of a volt on the other side of the level, and stay across it for two samples in a row.
 
 - It works with analog at up to 62.5 MS/s, in Stream and Burst. At 125 MS/s analog, choose a slower rate or turn on the channel's D, which uses its comparator instead.
 - In monitoring (2 or more analog channels) there's no analog-level trigger: the capture runs untriggered, and says so.
@@ -65,6 +69,9 @@ Kitsune checks the trigger before arming, and explains instead of starting a cap
 |---|---|
 | *The trigger is on CH*n*, which is off.* | Turn on D or A for that channel, pick another trigger channel, or set the trigger to None. |
 | *Pulse-width triggers are measured on CH*n*'s logic comparator…* | Turn on D for the pulse-width channel (it can stay analog too). |
+| *Set the pulse width above zero for the trigger.* | Enter a width for the pulse-width trigger. |
+| *For "In range" and "Out of range", the second width must be larger than the first.* | Swap or correct the two widths. |
+| *Set at least one channel of the pattern to 1 or 0…* | A pattern of all X matches nothing: click a channel to set it. |
 | *A pattern trigger needs at least one digital (D) channel.* | Turn on D for the channels in the pattern. |
 | *A pattern trigger can't run beside a single analog channel.* | Turn analog off, or use 2 or more analog channels (monitoring). |
 | *Pattern triggers work up to 83.33 MS/s digital.* | Choose a slower digital rate. |

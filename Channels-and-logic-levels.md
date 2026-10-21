@@ -24,7 +24,7 @@ In monitoring, the **Analog** rate setting becomes the shared total (10 kS/s dow
 
 **Double-click a channel's name** to rename it (or right-click ▸ **Rename**). Type the new name and press Enter; an empty name goes back to *CH*n**. A renamed channel shows its *CH*n** number beside the name.
 
-Names appear on the lanes, in the decoders and statistics, in the logic level list, and in VCD exports. They're kept with your settings and in setups (below). They aren't stored in saved `.kitsune` captures: a capture opened on another PC shows that PC's names.
+Names appear on the lanes, in the decoders and statistics, in the logic level list, and in VCD exports. They're kept with your settings, in setups (below), and in saved `.kitsune` captures, so a capture opened on another PC shows the names it was taken with.
 
 ## The right-click menu
 
@@ -69,7 +69,7 @@ It's a sign of life, not a measurement: a rare, very short pulse can be missed. 
 
 The level is sent to the board when a capture starts.
 
-**On a channel with only A on**, the level means something else. It's the voltage that channel triggers at, if you pick it as the trigger channel: an analog-level trigger (see [Triggers](Triggers#edge)). Here it can be negative, down to about −24.5 V.
+A channel with only A on has no comparator, so the logic level doesn't apply to it. To trigger on its voltage, see the **Level** of an [analog-level trigger](Triggers#edge).
 
 ## Setups
 
